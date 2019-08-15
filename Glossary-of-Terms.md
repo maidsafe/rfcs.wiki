@@ -32,6 +32,7 @@ A process to join the network.  Anything that joins the network has to go throug
 Links that couple together [identifiers](#Identifier) (descriptors).
 ## Chunk
 ## CLI
+Command Line Interface
 ## Client
 ## Client Account
 ## CoinBalance
@@ -46,6 +47,7 @@ Communications in Rust. A generic networking library that essentially connects t
 ## Disjoint Section
 A group of Vaults defined by their [XOR Address](#XOR-Address) prefix.
 ## Elder Farming
+## Encryption Key
 ## Farming Success
 ## Fleming
 ## Gossip Event
@@ -53,27 +55,55 @@ Any piece of information that is sent across the Network using the [Gossip proto
 ## Gossip Protocol
 ## Group
 8 [Nodes](#node) with a close [XOR address](#XOR-Address)
+## Hash
 ## Hop
 Hop is when you have to travel through neighbouring [Sections](#section) in the network to reach your destination. 
 ## Identifier
 ## Identity
+## Immutable Data 
+A data type that cannot be changed, nor deleted, and whose location is determined by the [hash](#hash) of the data itself. 
+## Invariant 
+A set of rules which enable the Network to maintain a stable state
 ## Linked Data
 ## Maid Manager
 ## MaidSafeCoin
 ## Maxwell
+## Merge 
+Merging is what happens when there are too few [nodes](#node) (below minimum [group](#group) size) in a [Section](#section) so the nodes ‘merge’ with another Section.  You can only merge with a [sibling](#sibling).   
 ## Message
+In this context it’s any network operation ([gossiping](#Gossip) messages, [relay](#Secure-Message-Relay)  messages, new [node](#node) joining, [consensus](#consensus).
 ## Mock Network
+## Neighbour 
+Relations to [sections](#sections) determined by the Network [Invariant](#Invariant). Neighbours are those sections which prefix differ by one bit, i.e the neighbour of ‘01’ is ‘11’ and ‘00’, ‘10’ is not a neighbour as you have to change both the ‘0’ and the ‘1’ (bits).
+## Network Event 
+[Nodes](#node) attempt to communicate ‘truths’ to each other on the network.
 ## Node
+An individual device on the network.
 ## Node Age
+An autonomous and decentralised [node](#node) reputation system that ranks nodes based on their age. 
 ## NRS
 ## PARSEC
+Protocol for Asynchronous, Reliable, Secure and Efficient [Consensus](#Consensus) = an algorithm that orders votes.
 ## Passphrase
 ## Password
 ## PBKDF
-## Persona Public Name
+## Persona 
+## Prefix
+First numbers (bits) at the beginning of the [XOR address] 
+## Proof-of-Resource
+CPU, reliability & bandwidth: features a new node needs to prove on a continuous basis. 
+## Proxy 
+Acts as an intermediary between the [client](#client) and the network / single [authority](#Authority)
+## Public Key
+## Public Name
+## Public Identity
+[Public Key](#Public-Key) and [Encryption Key](#Encryption-Key)
 ## Published Data
 ## QUIC
+## Quorum 
+Quorum is the minimum number of [nodes](#node) needed to cast a vote before an action can take place.
 ## RDF
+## Relay
 ## Routing
 ## RPC
 ## Rust
@@ -84,16 +114,32 @@ Hop is when you have to travel through neighbouring [Sections](#section) in the 
 ## SafeID
 ## Safe Network App
 ## Secure Message Relay 
+A way of validating the senders of [messages](#message) (not the messages) across [Disjoint Sections](#Disjoint-Section) of the Network.
 ## Secret
 ## Section
+A subset of all the addresses on the network.
+## Section info 
+An object that has info on the [section](#section) including [prefix](#prefix), version, members — [public identity](#public-identity), previous [hash](#hash), hash.
+## Self Encryption
+## Sharding
+The process by which sections change size, the location of responsibility and often their Neighbours due to splits and merges.
 ## Shared Data
+## Sibling
+A special case of neighbours. Siblings [prefixes](#prefix) differ by only 1 bit at the very last bit. In the example above 01 would be the sibling to 00. Siblings are of particular importance in the case of mergers
 ## Solid
 ## Split
+A split occurs in a section when the section gets too big and unbalanced.
+## Swarm
+The process by which one [node](#node) in a [Section](#Section) shares a received [message](#message) with every other node in that Section.
 ## Testnet
 ## Unpublished Data
 ## Vault
+## Vector
+## Version 
+The members of a [section](#section) at a given point in time.
 ## Versioned Data
 ## Wallet
 ## WebID
 ## XOR Address
+Every node or piece of data in the Network has a XOR Address, which is a 256-bit long identifier.
 ## XOR URL   
