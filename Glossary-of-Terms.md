@@ -48,7 +48,13 @@ A group of Vaults defined by their [XOR Address](#XOR-Address) prefix.
 ## Elder Farming
 ## Farming Success
 ## Fleming
+## Gossip Event
+Any piece of information that is sent across the Network using the [Gossip protocol](#Gossip-Protocol).
+## Gossip Protocol
 ## Group
+8 [Nodes](#node) with a close [XOR address](#XOR-Address)
+## Hop
+Hop is when you have to travel through neighbouring [Sections](#section) in the network to reach your destination. 
 ## Identifier
 ## Identity
 ## Linked Data
@@ -91,4 +97,3 @@ A group of Vaults defined by their [XOR Address](#XOR-Address) prefix.
 ## WebID
 ## XOR Address
 ## XOR URL   
- 
