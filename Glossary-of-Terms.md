@@ -31,6 +31,7 @@ A process to join the network.  Anything that joins the network has to go throug
 ## Chain
 Links that couple together [identifiers](#Identifier) (descriptors).
 ## Chunk
+## Churn
 ## CLI
 Command Line Interface
 ## Client
@@ -43,11 +44,14 @@ Command Line Interface
 Communications in Rust. A generic networking library that essentially connects two nodes/peers/computers directly without an intermediate server. CRUST has now been replaced with [QUIC](#QUIC).
 ## Data
 ## DataChain
+Data Chains are a container that allows large blocks of data to be maintained. These blocks can be validated by a [node](#node) on a network, close to the [data name](#Data-Name), to contain valid data that was guaranteed to have been correctly stored onto the network. 
+## Data Name
 ## Data Type
 ## Disjoint Section
 A group of Vaults defined by their [XOR Address](#XOR-Address) prefix.
 ## Elder Farming
 ## Encryption Key
+## Farm Attempt
 ## Farming Success
 ## Fleming
 ## Gossip Event
@@ -56,6 +60,8 @@ Any piece of information that is sent across the Network using the [Gossip proto
 ## Group
 8 [Nodes](#node) with a close [XOR address](#XOR-Address)
 ## Hash
+A cryptographic one way function that produces a fixed length representation of any input.
+## Hole Punching
 ## Hop
 Hop is when you have to travel through neighbouring [Sections](#section) in the network to reach your destination. 
 ## Identifier
@@ -64,15 +70,18 @@ Hop is when you have to travel through neighbouring [Sections](#section) in the 
 A data type that cannot be changed, nor deleted, and whose location is determined by the [hash](#hash) of the data itself. 
 ## Invariant 
 A set of rules which enable the Network to maintain a stable state
+## Kadmelia
 ## Linked Data
 ## Maid Manager
 ## MaidSafeCoin
+## Malice
 ## Maxwell
 ## Merge 
 Merging is what happens when there are too few [nodes](#node) (below minimum [group](#group) size) in a [Section](#section) so the nodes ‘merge’ with another Section.  You can only merge with a [sibling](#sibling).   
 ## Message
 In this context it’s any network operation ([gossiping](#Gossip) messages, [relay](#Secure-Message-Relay)  messages, new [node](#node) joining, [consensus](#consensus).
 ## Mock Network
+## Mutable Data
 ## Neighbour 
 Relations to [sections](#sections) determined by the Network [Invariant](#Invariant). Neighbours are those sections which prefix differ by one bit, i.e the neighbour of ‘01’ is ‘11’ and ‘00’, ‘10’ is not a neighbour as you have to change both the ‘0’ and the ‘1’ (bits).
 ## Network Event 
@@ -129,9 +138,11 @@ A special case of neighbours. Siblings [prefixes](#prefix) differ by only 1 bit 
 ## Solid
 ## Split
 A split occurs in a section when the section gets too big and unbalanced.
+## Structured Data
 ## Swarm
 The process by which one [node](#node) in a [Section](#Section) shares a received [message](#message) with every other node in that Section.
 ## Testnet
+## UDP
 ## Unpublished Data
 ## Vault
 ## Vector
