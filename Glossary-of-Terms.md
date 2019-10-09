@@ -163,6 +163,7 @@ The members of a [section](#section) at a given point in time.
 Built atop AppendOnlyData, it uses timestamps for keys and data at a given version is entered as the value.
 ## Wallet
 Data struct on SAFE. Unpublished. Houses SafeKey's Secret Key, links to the Public SafeKey for receiving funds. Can be names (for ease of use). May contain many Wallets. A default wallet may be defined.
+## Wallet Address
 ## WebID
 https://dvcs.w3.org/hg/WebID/raw-file/tip/spec/identity-respec.html
 ## XOR Address
