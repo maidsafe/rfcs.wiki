@@ -7,7 +7,9 @@ Asynchronous Byzantine Fault Tolerance
 Acknowledgement, confirmation that a message has been received successfully
 ## Account
 ## AccountPacket
-## Account Secret
+The account information stored on the network. Contains, keys, wallets, containers etc. Retrieved via password/passphrase hashing.
+## Account Passphrase
+Second of two-part password-passphrase used to locate account packet.
 ## Accumulating Node
 The [node](#node) that collates the message and signatures before sending when the sending authority is multiple
 ## Accumulation at Source
@@ -17,6 +19,7 @@ When proofs are accumulated at the source of a message rather than the destinati
 Ability to append information to an existing piece of data, you cannot change what already exists. 
 ## Append Only Data
 ## Authenticate
+Get permissions to perform requested functionality on the network
 ## Authenticator
 ## Autonomous
 The ability for the network to manage data without human intervention.
@@ -26,6 +29,7 @@ A label that is applied to any message that determines its ultimate destination.
 A process to join the network.  Anything that joins the network has to go through the Bootstrapping process.
 ## BLS
 ## Browser
+GUI for browser HTMl sites.
 ## Buffer
 [Nodes](#node) additional to the minimum [group](#group) size that are required before a [split](#split) can occur to reduce merges.
 ## Chain
@@ -36,7 +40,7 @@ Links that couple together [identifiers](#Identifier) (descriptors).
 Command Line Interface
 ## Client
 ## Client Account
-## CoinBalance
+
 ## Concrete Coin
 ## Consensus
 ## Container
@@ -66,12 +70,14 @@ A cryptographic one way function that produces a fixed length representation of 
 Hop is when you have to travel through neighbouring [Sections](#section) in the network to reach your destination. 
 ## Identifier
 ## Identity
+See SAFE-ID
 ## Immutable Data 
 A data type that cannot be changed, nor deleted, and whose location is determined by the [hash](#hash) of the data itself. 
 ## Invariant 
 A set of rules which enable the Network to maintain a stable state
 ## Kadmelia
 ## Linked Data
+Data which links via url to other data. (https://www.w3.org/standards/semanticweb/data)
 ## Maid Manager
 ## MaidSafeCoin
 ## Malice
@@ -104,7 +110,9 @@ CPU, reliability & bandwidth: features a new node needs to prove on a continuous
 ## Proxy 
 Acts as an intermediary between the [client](#client) and the network / single [authority](#Authority)
 ## Public Key
+See SafeKey
 ## Public Name
+NRS service string used as human readable reference to a xourl. Uses the Name Resolution System.
 ## Public Identity
 [Public Key](#Public-Key) and [Encryption Key](#Encryption-Key)
 ## Published Data
@@ -120,7 +128,9 @@ Quorum is the minimum number of [nodes](#node) needed to cast a vote before an a
 ## Safecoin
 ## SAFE CLI
 ## SafeKey
+Public accessible BLS key, stored at a xorurl derived from the BLS key. The Key contains info on the balance of safecoins for that key. Each key will have generated a secret key, not stored (automatically) on the network. This is required to spend safecoins.
 ## SafeID
+RDF data struct based upon webid.
 ## Safe Network App
 ## Secure Message Relay 
 A way of validating the senders of [messages](#message) (not the messages) across [Disjoint Sections](#Disjoint-Section) of the Network.
@@ -149,8 +159,11 @@ The process by which one [node](#node) in a [Section](#Section) shares a receive
 ## Version 
 The members of a [section](#section) at a given point in time.
 ## Versioned Data
+Built atop AppendOnlyData, it uses timestamps for keys and data at a given version is entered as the value.
 ## Wallet
+Data struct on SAFE. Unpublished. Houses SafeKey's Secret Key, links to the Public SafeKey for receiving funds. Can be names (for ease of use). May contain many Wallets. A default wallet may be defined.
 ## WebID
+https://dvcs.w3.org/hg/WebID/raw-file/tip/spec/identity-respec.html
 ## XOR Address
 Every node or piece of data in the Network has a XOR Address, which is a 256-bit long identifier.
 ## XOR URL   
