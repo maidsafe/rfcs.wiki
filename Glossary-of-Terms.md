@@ -76,7 +76,7 @@ See SAFE-ID
 A data type that cannot be changed, nor deleted, and whose location is determined by the [hash](#hash) of the data itself. 
 ## Invariant 
 A set of rules which enable the Network to maintain a stable state
-## Kadmelia
+## Kademlia
 ## Linked Data
 Data which links via url to other data. (https://www.w3.org/standards/semanticweb/data)
 ## Maid Manager
