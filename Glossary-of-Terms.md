@@ -28,6 +28,7 @@ A label that is applied to any message that determines its ultimate destination.
 ## Bootstrapping
 A process to join the network.  Anything that joins the network has to go through the Bootstrapping process.
 ## BLS
+Boneh-Lynn-Shacham cryptographic scheme
 ## Browser
 GUI for browser HTMl sites.
 ## Buffer
